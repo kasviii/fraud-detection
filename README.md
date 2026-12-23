@@ -283,7 +283,7 @@ pytest tests/test_api_ci.py -v
 
 ## 🤖 AI Tools Used
 
-Claude (Anthropic) assisted with code structure, and documentation.
+Claude (Anthropic) assisted with documentation.
 
 ---
 
